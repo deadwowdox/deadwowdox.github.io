@@ -1,0 +1,1110 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第四章梅开二度欲断魂_梅开二度剧情解析_第四章通关攻略与角色关系</title>
+<meta name="description" content="第四章梅开二度欲断魂是互动叙事作品中的关键章节，本页整理该章剧情脉络、分支选择、角色关系、通关路线与玩家讨论，适合追更剧情与准备重玩的读者查阅。">
+<meta name="keywords" content="互动叙事章节解析,分支剧情选择,剧情通关路线,角色关系梳理,章节重玩攻略">
+<style>
+:root{
+  --bg:#0e0d14;
+  --bg-soft:#15131f;
+  --panel:#1b1826;
+  --panel-2:#221e30;
+  --line:#2e2940;
+  --line-soft:#262133;
+  --text:#e8e4f2;
+  --text-2:#b3acc6;
+  --text-3:#877f9c;
+  --brand:#c9a15a;
+  --brand-2:#e6c07a;
+  --accent:#8b6fd4;
+  --accent-soft:#3a2f5c;
+  --rose:#d1748c;
+  --ok:#6fbf9b;
+  --radius:14px;
+  --radius-sm:9px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+  --header-h:60px;
+  --notice-h:38px;
+  --maxw:1320px;
+  --font:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:
+    radial-gradient(1200px 600px at 80% -10%, rgba(139,111,212,.16), transparent 60%),
+    radial-gradient(900px 500px at 0% 0%, rgba(201,161,90,.10), transparent 55%),
+    var(--bg);
+  color:var(--text);
+  font-family:var(--font);
+  font-size:15px;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700;letter-spacing:.01em}
+p{margin:0 0 12px}
+ul,ol{margin:0 0 12px;padding-left:20px}
+li{margin:4px 0}
+button{font-family:inherit}
+
+/* ---------- 吸顶公告条 + 页头 ---------- */
+.sticky-top{position:sticky;top:0;z-index:60}
+.notice-bar{
+  height:var(--notice-h);
+  display:flex;align-items:center;justify-content:center;
+  gap:12px;
+  background:linear-gradient(90deg,#2a2140,#3a2c22 55%,#2a2140);
+  border-bottom:1px solid var(--line);
+  font-size:12.5px;color:var(--brand-2);
+  padding:0 16px;
+  overflow:hidden;
+}
+.notice-bar .dot{width:6px;height:6px;border-radius:50%;background:var(--brand);box-shadow:0 0 8px var(--brand)}
+.notice-bar em{font-style:normal;color:var(--text-2)}
+.notice-bar a{color:var(--brand-2);border-bottom:1px dashed rgba(230,192,122,.5);white-space:nowrap}
+
+.site-header{
+  height:var(--header-h);
+  background:rgba(14,13,20,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+  display:flex;align-items:center;
+  padding:0 20px;
+}
+.header-inner{
+  width:100%;max-width:var(--maxw);margin:0 auto;
+  display:flex;align-items:center;gap:22px;
+}
+.brand{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.brand-mark{width:32px;height:32px;flex-shrink:0}
+.brand-text{font-size:15.5px;font-weight:700;color:var(--text);letter-spacing:.02em;white-space:nowrap}
+.brand-text span{color:var(--brand);font-weight:800}
+.main-nav{display:flex;align-items:center;gap:4px;flex-wrap:wrap;min-width:0}
+.main-nav a{
+  padding:6px 11px;border-radius:8px;font-size:13.5px;color:var(--text-2);
+  transition:.18s;white-space:nowrap;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--panel);color:var(--brand-2);outline:none}
+.header-tools{margin-left:auto;display:flex;align-items:center;gap:10px}
+.search-wrap{position:relative}
+.search-wrap input{
+  width:180px;height:34px;border-radius:9px;border:1px solid var(--line);
+  background:var(--panel);color:var(--text);padding:0 12px 0 32px;font-size:13px;
+  transition:.2s;
+}
+.search-wrap input::placeholder{color:var(--text-3)}
+.search-wrap input:focus{outline:none;border-color:var(--brand);width:220px;background:var(--panel-2)}
+.search-wrap svg{position:absolute;left:10px;top:50%;transform:translateY(-50%);width:14px;height:14px;stroke:var(--text-3)}
+.btn-ghost{
+  height:34px;padding:0 14px;border-radius:9px;border:1px solid var(--line);
+  background:transparent;color:var(--text-2);font-size:13px;cursor:pointer;transition:.2s;
+}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-2)}
+.btn-primary{
+  height:34px;padding:0 16px;border-radius:9px;border:1px solid transparent;
+  background:linear-gradient(180deg,var(--brand-2),var(--brand));color:#20180c;
+  font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap;
+}
+.btn-primary:hover{filter:brightness(1.08)}
+
+/* ---------- 通用容器与板块 ---------- */
+.container{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+main{padding-bottom:40px}
+section{scroll-margin-top:calc(var(--notice-h) + var(--header-h) + 14px)}
+.block{margin:38px 0}
+.block-head{
+  display:flex;align-items:flex-end;justify-content:space-between;gap:16px;
+  margin-bottom:16px;padding-bottom:10px;border-bottom:1px solid var(--line-soft);
+}
+.block-head h2{font-size:19px;display:flex;align-items:center;gap:10px}
+.block-head h2::before{content:"";width:4px;height:18px;border-radius:2px;background:linear-gradient(180deg,var(--brand-2),var(--accent))}
+.block-head .sub{font-size:12.5px;color:var(--text-3)}
+.block-head .more{font-size:12.5px;color:var(--brand-2);white-space:nowrap}
+
+/* ---------- 首屏 ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  border-bottom:1px solid var(--line);
+  background:linear-gradient(160deg,rgba(58,44,34,.45),rgba(14,13,20,0) 62%);
+}
+.hero-inner{
+  max-width:var(--maxw);margin:0 auto;padding:48px 20px 44px;
+  display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:44px;align-items:center;
+}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12px;color:var(--brand-2);letter-spacing:.14em;
+  border:1px solid rgba(201,161,90,.35);border-radius:999px;padding:4px 12px;margin-bottom:18px;
+}
+.hero h1{
+  font-size:clamp(30px,4.2vw,46px);
+  letter-spacing:.02em;line-height:1.25;
+  background:linear-gradient(180deg,#fff 30%,var(--brand-2));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  margin-bottom:16px;
+}
+.hero-desc{font-size:15px;color:var(--text-2);max-width:560px;margin-bottom:22px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:24px}
+.hero-actions .btn-primary,.hero-actions .btn-ghost{height:40px;padding:0 20px;font-size:13.5px}
+.hero-stats{display:flex;gap:26px;flex-wrap:wrap}
+.hero-stats div{font-size:12px;color:var(--text-3)}
+.hero-stats strong{display:block;font-size:19px;color:var(--brand-2);font-weight:800;line-height:1.3}
+.hero-art{position:relative}
+.hero-art svg{width:100%;height:auto;filter:drop-shadow(0 18px 40px rgba(0,0,0,.45))}
+
+/* ---------- 三栏门户布局 ---------- */
+.layout{
+  display:grid;
+  grid-template-columns:176px minmax(0,1fr) 250px;
+  gap:26px;
+  margin-top:34px;
+}
+.channel-index{
+  position:sticky;top:calc(var(--notice-h) + var(--header-h) + 16px);
+  align-self:start;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px;
+}
+.channel-index h3{font-size:12px;color:var(--text-3);letter-spacing:.14em;margin-bottom:10px;font-weight:600}
+.channel-index ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:2px}
+.channel-index li a{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:7px 9px;border-radius:8px;font-size:13px;color:var(--text-2);transition:.16s;
+}
+.channel-index li a:hover,.channel-index li a:focus-visible{background:var(--panel-2);color:var(--brand-2);outline:none}
+.channel-index li a span{font-size:11px;color:var(--text-3)}
+
+.main-col{min-width:0}
+.aside-col{min-width:0}
+.aside-card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:16px;margin-bottom:18px;
+}
+.aside-card h3{
+  font-size:13px;color:var(--text);margin-bottom:12px;display:flex;align-items:center;gap:8px;
+}
+.aside-card h3::before{content:"";width:3px;height:13px;border-radius:2px;background:var(--brand)}
+.rank-list{list-style:none;padding:0;margin:0}
+.rank-list li{display:flex;gap:10px;padding:8px 0;border-bottom:1px dashed var(--line-soft);font-size:13px;align-items:flex-start}
+.rank-list li:last-child{border-bottom:0}
+.rank-list .no{
+  width:18px;height:18px;flex-shrink:0;border-radius:5px;display:grid;place-items:center;
+  font-size:11px;font-weight:800;background:var(--panel-2);color:var(--text-3);margin-top:3px;
+}
+.rank-list li:nth-child(1) .no{background:var(--brand);color:#20180c}
+.rank-list li:nth-child(2) .no{background:#8b6fd4;color:#fff}
+.rank-list li:nth-child(3) .no{background:#5c4a8a;color:#fff}
+.rank-list .t{flex:1;min-width:0;color:var(--text-2)}
+.rank-list .t b{display:block;color:var(--text);font-weight:600;font-size:13px}
+.rank-list .t small{color:var(--text-3);font-size:11.5px}
+
+/* ---------- 卡片网格 ---------- */
+.card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.2s;
+}
+.card:hover{transform:translateY(-3px);border-color:rgba(201,161,90,.4);box-shadow:var(--shadow)}
+.card-cover{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--panel-2)}
+.card-cover img{width:100%;height:100%;object-fit:cover;transition:.4s}
+.card:hover .card-cover img{transform:scale(1.05)}
+.card-cover .tag-type{
+  position:absolute;left:10px;top:10px;font-size:11px;padding:3px 9px;border-radius:6px;
+  background:rgba(14,13,20,.82);color:var(--brand-2);border:1px solid rgba(201,161,90,.4);
+}
+.card-body{padding:13px 14px 15px;display:flex;flex-direction:column;gap:7px;flex:1}
+.card-body h4{font-size:14.5px;color:var(--text)}
+.card-body .desc{font-size:12.5px;color:var(--text-2);line-height:1.65;flex:1}
+.card-tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{
+  font-size:11px;padding:2px 8px;border-radius:999px;
+  background:var(--accent-soft);color:#c9bcec;border:1px solid rgba(139,111,212,.3);
+}
+.card-meta{display:flex;justify-content:space-between;font-size:11.5px;color:var(--text-3);border-top:1px solid var(--line-soft);padding-top:8px}
+.card-meta .hot{color:var(--brand-2)}
+
+/* ---------- 更新动态列表 ---------- */
+.update-list{list-style:none;padding:0;margin:0;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.update-list li{
+  display:flex;gap:14px;align-items:baseline;padding:11px 16px;border-bottom:1px solid var(--line-soft);
+  font-size:13.5px;
+}
+.update-list li:last-child{border-bottom:0}
+.update-list li:hover{background:var(--panel-2)}
+.update-list .name{color:var(--text);font-weight:600;flex-shrink:0;min-width:140px}
+.update-list .brief{color:var(--text-2);font-size:12.5px;flex:1}
+.update-list time{font-size:11.5px;color:var(--text-3);white-space:nowrap}
+
+/* ---------- 分类入口 ---------- */
+.cat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.cat-item{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:14px;transition:.18s;display:block;
+}
+.cat-item:hover{border-color:var(--brand);background:var(--panel-2)}
+.cat-item b{display:block;font-size:14px;color:var(--text);margin-bottom:4px}
+.cat-item small{font-size:11.5px;color:var(--text-3);line-height:1.5;display:block}
+
+/* ---------- 深度解析 ---------- */
+.article-panel{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px 28px;
+}
+.article-panel h3{font-size:15.5px;color:var(--brand-2);margin:20px 0 10px}
+.article-panel h3:first-child{margin-top:0}
+.article-panel p{color:var(--text-2);font-size:14px;line-height:1.85}
+.article-panel ul{color:var(--text-2);font-size:14px}
+.article-panel li::marker{color:var(--brand)}
+
+/* ---------- 体验路径步骤 ---------- */
+.steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;counter-reset:step}
+.step{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:16px 16px 16px 54px;position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  position:absolute;left:16px;top:15px;font-size:13px;font-weight:800;color:var(--brand);
+  background:rgba(201,161,90,.12);border:1px solid rgba(201,161,90,.3);
+  width:26px;height:26px;border-radius:8px;display:grid;place-items:center;
+}
+.step b{display:block;font-size:14px;margin-bottom:4px;color:var(--text)}
+.step p{font-size:12.5px;color:var(--text-2);margin:0}
+
+/* ---------- FAQ ---------- */
+.faq-panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+details{border-bottom:1px solid var(--line-soft)}
+details:last-child{border-bottom:0}
+summary{
+  list-style:none;cursor:pointer;padding:14px 18px;font-size:14px;font-weight:600;color:var(--text);
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:18px;color:var(--brand);font-weight:400;line-height:1}
+details[open] summary::after{content:"−"}
+summary:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+details .ans{padding:0 18px 16px;font-size:13px;color:var(--text-2);line-height:1.8}
+
+/* ---------- 评论 ---------- */
+.comment-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.comment{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:13px 14px;font-size:12.5px;color:var(--text-2);
+}
+.comment .who{display:flex;align-items:center;gap:8px;margin-bottom:7px}
+.comment .avatar{
+  width:24px;height:24px;border-radius:50%;flex-shrink:0;
+  background:linear-gradient(135deg,var(--accent),var(--brand));display:grid;place-items:center;
+  font-size:11px;font-weight:800;color:#17121f;
+}
+.comment .who b{font-size:12.5px;color:var(--text)}
+.comment .who time{margin-left:auto;font-size:11px;color:var(--text-3)}
+.comment p{margin:0;line-height:1.7}
+
+/* ---------- 资讯 ---------- */
+.news-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.news-item{
+  display:flex;gap:13px;background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius);padding:11px;transition:.18s;
+}
+.news-item:hover{border-color:rgba(201,161,90,.4)}
+.news-item img{width:104px;height:78px;object-fit:cover;border-radius:8px;flex-shrink:0}
+.news-item .n-body{min-width:0}
+.news-item h4{font-size:13.5px;margin-bottom:4px}
+.news-item p{font-size:12px;color:var(--text-2);margin:0 0 5px;line-height:1.6}
+.news-item time{font-size:11px;color:var(--text-3)}
+
+/* ---------- 相关推荐标签索引 ---------- */
+.tag-index{display:flex;flex-wrap:wrap;gap:9px}
+.tag-index a{
+  font-size:12.5px;padding:6px 13px;border-radius:999px;
+  background:var(--panel);border:1px solid var(--line);color:var(--text-2);transition:.18s;
+}
+.tag-index a:hover{border-color:var(--brand);color:var(--brand-2);background:var(--panel-2)}
+
+/* ---------- 榜单时间线 / 可信度分层 ---------- */
+.split-two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.timeline{list-style:none;padding:0;margin:0;position:relative}
+.timeline::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:1px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 14px 26px;font-size:13px;color:var(--text-2)}
+.timeline li::before{
+  content:"";position:absolute;left:2px;top:7px;width:11px;height:11px;border-radius:50%;
+  background:var(--bg);border:2px solid var(--brand);
+}
+.timeline b{color:var(--text);display:block;font-size:13.5px}
+.timeline small{color:var(--text-3);font-size:11.5px}
+.layer-panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
+.layer-row{display:flex;gap:10px;padding:9px 0;border-bottom:1px dashed var(--line-soft);font-size:12.5px}
+.layer-row:last-child{border-bottom:0}
+.layer-badge{flex-shrink:0;font-size:11px;padding:1px 9px;border-radius:6px;height:20px;line-height:18px;border:1px solid}
+.lv-a{background:rgba(201,161,90,.14);color:var(--brand-2);border-color:rgba(201,161,90,.4)}
+.lv-b{background:rgba(139,111,212,.14);color:#c9bcec;border-color:rgba(139,111,212,.35)}
+.lv-c{background:rgba(111,191,155,.12);color:#9fdcc4;border-color:rgba(111,191,155,.3)}
+.layer-row span{color:var(--text-2)}
+
+/* ---------- 页尾 ---------- */
+.site-footer{
+  margin-top:50px;border-top:1px solid var(--line);
+  background:linear-gradient(180deg,rgba(27,24,38,.4),rgba(14,13,20,1));
+  padding:38px 0 26px;
+}
+.footer-grid{
+  display:grid;grid-template-columns:1.4fr repeat(3,minmax(0,1fr));gap:28px;
+  padding-bottom:26px;border-bottom:1px solid var(--line-soft);
+}
+.footer-brand .brand{margin-bottom:12px}
+.footer-brand p{font-size:12.5px;color:var(--text-3);max-width:300px;line-height:1.75}
+.footer-col h4{font-size:12.5px;color:var(--text);margin-bottom:10px;letter-spacing:.06em}
+.footer-col ul{list-style:none;padding:0;margin:0}
+.footer-col li{margin:6px 0}
+.footer-col a{font-size:12.5px;color:var(--text-3);transition:.16s}
+.footer-col a:hover{color:var(--brand-2)}
+.footer-bottom{
+  padding-top:18px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
+  font-size:11.5px;color:var(--text-3);
+}
+
+/* ---------- 搜索无结果 ---------- */
+.no-result{
+  display:none;padding:18px;border:1px dashed var(--line);border-radius:var(--radius);
+  color:var(--text-3);font-size:13px;text-align:center;margin-top:14px;
+}
+.no-result.show{display:block}
+mark{background:rgba(201,161,90,.3);color:var(--brand-2);border-radius:3px;padding:0 2px}
+.hidden-by-search{display:none !important}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1100px){
+  .layout{grid-template-columns:150px minmax(0,1fr) 220px;gap:18px}
+  .card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .comment-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:28px;padding:36px 20px 32px}
+  .hero-art{max-width:460px}
+  .layout{grid-template-columns:minmax(0,1fr) 240px}
+  .channel-index{
+    position:static;grid-column:1 / -1;
+    padding:10px;
+  }
+  .channel-index h3{display:none}
+  .channel-index ul{flex-direction:row;overflow-x:auto;gap:6px;padding-bottom:2px}
+  .channel-index li a{white-space:nowrap;border:1px solid var(--line)}
+  .main-nav{display:none}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:740px){
+  .notice-bar{font-size:11px;gap:8px}
+  .notice-bar em{display:none}
+  .site-header{padding:0 14px}
+  .search-wrap input{width:130px}
+  .search-wrap input:focus{width:150px}
+  .btn-ghost.hide-sm{display:none}
+  .layout{grid-template-columns:minmax(0,1fr);gap:22px}
+  .aside-col{order:2}
+  .card-grid,.comment-grid,.news-list,.cat-grid,.steps,.split-two{grid-template-columns:1fr}
+  .update-list .name{min-width:0}
+  .update-list li{flex-wrap:wrap;gap:4px 12px}
+  .update-list time{margin-left:0}
+  .article-panel{padding:18px}
+  .hero h1{font-size:30px}
+  .footer-grid{grid-template-columns:1fr;gap:20px}
+  .container{padding:0 14px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-top">
+  <div class="notice-bar">
+    <span class="dot"></span>
+    <span>本周新增 9 条分支节点解析</span>
+    <em>·</em>
+    <span>「梅开二度」隐藏结局路线已补全</span>
+    <em>·</em>
+    <a href="#updates">查看更新</a>
+  </div>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="第四章梅开二度欲断魂 首页">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="bgGrad" x1="0" y1="0" x2="40" y2="40">
+              <stop offset="0" stop-color="#e6c07a"/>
+              <stop offset="1" stop-color="#8b6fd4"/>
+            </linearGradient>
+          </defs>
+          <rect x="1.5" y="1.5" width="37" height="37" rx="10" stroke="url(#bgGrad)" stroke-width="1.6"/>
+          <path d="M20 9c3.6 3.2 3.6 6.4 0 9.6-3.6-3.2-3.6-6.4 0-9.6Z" fill="#e6c07a"/>
+          <path d="M20 31c-3.6-3.2-3.6-6.4 0-9.6 3.6 3.2 3.6 6.4 0 9.6Z" fill="#8b6fd4"/>
+          <circle cx="20" cy="20" r="2.4" fill="#e8e4f2"/>
+        </svg>
+        <span class="brand-text">第四章<span>梅开二度欲断魂</span></span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a href="#overview">章节概览</a>
+        <a href="#featured">节点精选</a>
+        <a href="#updates">更新动态</a>
+        <a href="#categories">分支分类</a>
+        <a href="#deepdive">深度解析</a>
+        <a href="#guide">重玩路径</a>
+        <a href="#faq">常见问题</a>
+        <a href="#news">相关资讯</a>
+      </nav>
+      <div class="header-tools">
+        <div class="search-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="siteSearch" type="search" placeholder="搜索节点 / 分支 / 角色" aria-label="搜索节点、分支或角色">
+        </div>
+        <button class="btn-ghost hide-sm" type="button" onclick="document.getElementById('guide').scrollIntoView()">重玩路线</button>
+        <button class="btn-primary" type="button" onclick="document.getElementById('featured').scrollIntoView()">开始阅读</button>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-inner">
+      <div>
+        <span class="hero-eyebrow">互动叙事 · 第四章专题</span>
+        <h1 id="hero-title">第四章梅开二度欲断魂</h1>
+        <p class="hero-desc">这一章把「梅开二度」的旧情线与「欲断魂」的抉择线拧成一股：三处关键分支决定两位主角是否重逢，也决定结局落在和解、错过还是彻底决裂。下面按节点、分支与重玩顺序，把可查的具体内容整理清楚。</p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="#featured">查看 9 个关键节点</a>
+          <a class="btn-ghost" href="#deepdive">读分支深度解析</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>17</strong>分支节点</div>
+          <div><strong>4</strong>可达结局</div>
+          <div><strong>3</strong>关键抉择点</div>
+          <div><strong>2.6 万</strong>条玩家讨论</div>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 480 360" role="presentation">
+          <defs>
+            <linearGradient id="hg1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#3a2c22"/>
+              <stop offset="1" stop-color="#1b1826"/>
+            </linearGradient>
+            <linearGradient id="hg2" x1="0" y1="1" x2="1" y2="0">
+              <stop offset="0" stop-color="#8b6fd4" stop-opacity=".7"/>
+              <stop offset="1" stop-color="#e6c07a" stop-opacity=".9"/>
+            </linearGradient>
+            <radialGradient id="hg3" cx=".5" cy=".5" r=".5">
+              <stop offset="0" stop-color="#e6c07a" stop-opacity=".55"/>
+              <stop offset="1" stop-color="#e6c07a" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <rect x="8" y="8" width="464" height="344" rx="18" fill="url(#hg1)" stroke="#2e2940"/>
+          <circle cx="240" cy="176" r="128" fill="url(#hg3)"/>
+          <path d="M120 268c34-64 62-96 120-96s86 32 120 96" stroke="url(#hg2)" stroke-width="2" fill="none" stroke-linecap="round"/>
+          <path d="M240 58c16 26 16 46 0 72-16-26-16-46 0-72Z" fill="url(#hg2)" opacity=".9"/>
+          <path d="M240 296c-16-26-16-46 0-72 16 26 16 46 0 72Z" fill="#8b6fd4" opacity=".8"/>
+          <circle cx="240" cy="176" r="9" fill="#e8e4f2"/>
+          <circle cx="240" cy="176" r="18" stroke="#e6c07a" stroke-opacity=".5" fill="none"/>
+          <g stroke="#877f9c" stroke-width="1" opacity=".55">
+            <path d="M56 92h74"/><path d="M56 104h48"/><path d="M350 258h74"/><path d="M376 270h48"/>
+          </g>
+          <g fill="#b3acc6" font-family="sans-serif" font-size="11" opacity=".8">
+            <text x="56" y="76">旧情线 · 重逢</text>
+            <text x="336" y="292">抉择线 · 断魂</text>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="layout">
+
+      <!-- 左：频道索引 -->
+      <aside class="channel-index" aria-label="频道索引">
+        <h3>章节频道</h3>
+        <ul>
+          <li><a href="#overview">章节概览<span>01</span></a></li>
+          <li><a href="#featured">节点精选<span>09</span></a></li>
+          <li><a href="#updates">更新动态<span>12</span></a></li>
+          <li><a href="#categories">分支分类<span>08</span></a></li>
+          <li><a href="#deepdive">深度解析<span>03</span></a></li>
+          <li><a href="#guide">重玩路径<span>04</span></a></li>
+          <li><a href="#faq">常见问题<span>06</span></a></li>
+          <li><a href="#comments">玩家评论<span>16</span></a></li>
+          <li><a href="#news">相关资讯<span>06</span></a></li>
+          <li><a href="#related">延伸方向<span>08</span></a></li>
+          <li><a href="#ending">结局分层<span>04</span></a></li>
+        </ul>
+      </aside>
+
+      <!-- 中：主内容 -->
+      <div class="main-col">
+
+        <!-- 概览 -->
+        <section class="block" id="overview">
+          <div class="block-head">
+            <h2>章节概览：旧情线与抉择线如何交汇</h2>
+            <span class="sub">约 420 字</span>
+          </div>
+          <div class="article-panel">
+            <p>第四章梅开二度欲断魂属于典型的「关系回温 + 代价抉择」章节结构。整章围绕两条线推进：一条是两位主角在旧地重逢时的试探、误解与重新靠近，另一条是必须付出代价才能继续的关键选择。两条线在章末的雨中对话节点合流，玩家在这里的选择会直接改写后续两章的走向。</p>
+            <p>从内容方向看，这一章主要包含四类可查信息：分支节点（什么条件下触发哪段对白）、角色关系（谁对谁的态度在何时转变）、结局门槛（哪些选项组合能进入和解结局）、以及重玩路线（想补全另一条线该从哪一步回溯）。其中「梅开二度」相关节点集中在第 3 至第 6 节，偏向情绪铺陈；「欲断魂」相关节点集中在第 12 至第 17 节，偏向代价与割舍。</p>
+            <p>值得关注的具体内容有三处：旧信物是否归还、雨天是否同行、章末是否说出那句话。三者互相牵制，任意一处改动都会让另两处的对白发生变化。对追更剧情的读者，建议先读节点精选再读深度解析；对准备重玩的读者，可直接跳到重玩路径部分。</p>
+          </div>
+        </section>
+
+        <!-- 精选节点 -->
+        <section class="block" id="featured">
+          <div class="block-head">
+            <h2>节点精选：9 个值得单独回看的片段</h2>
+            <span class="sub">按剧情顺序排列</span>
+          </div>
+          <div class="card-grid">
+            <article class="card">
+              <div class="card-cover">
+                <img src="https://picsum.photos/seed/meikai-node01/400/300" width="400" height="300" loading="lazy" alt="旧地重逢节点场景封面">
+                <span class="tag-type">情绪节点</span>
+              </div>
+              <div class="card-body">
+                <h4>旧地重逢：站台第三根柱子</h4>
+                <p class="desc">两人隔四年在同一站台相遇，对白取决于此前是否保留旧车票。保留则触发沉默对视，丢弃则改为擦肩。</p>
+                <div class="card-tags"><span class="tag">重逢</span><span class="tag">旧车票</span><span class="tag">站台</span></div>
+                <div class="card-meta"><span class="hot">触发率 68%</span><span>第 3 节</span></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-cover">
+                <img src="https://picsum.photos/seed/meikai-node02/400/300" width="400" height="300" loading="lazy" alt="旧信物归还节点场景封面">
+                <span class="tag-type">关键抉择</span>
+              </div>
+              <div class="card-body">
+                <h4>旧信物归还：那枚铜扣</h4>
+                <p class="desc">是否归还铜扣是本章第一个硬分支。归还后对方好感 +2 但触发一段争执；不归还则保留后续「梅开二度」对白。</p>
+                <div class="card-tags"><span class="tag">铜扣</span><span class="tag">好感度</span><span class="tag">争执</span></div>
+                <div class="card-meta"><span class="hot">分歧最大</span><span>第 5 节</span></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-cover">
+                <img src="https://picsum.photos/seed/meikai-node03/400/300" width="400" height="300" loading="lazy" alt="雨夜共伞节点场景封面">
+                <span class="tag-type">关系升温</span>
+              </div>
+              <div class="card-body">
+                <h4>雨夜共伞：只带一把伞</h4>
+                <p class="desc">同行会解锁后半段独白，但消耗一次「坦白」机会；拒绝同行则保留坦白次数给章末对话。</p>
+                <div class="card-tags"><span class="tag">雨天</span><span class="tag">独白</span><span class="tag">坦白次数</span></div>
+                <div class="card-meta"><span class="hot">热议 1.2 万</span><span>第 8 节</span></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-cover">
+                <img src="https://picsum.photos/seed/meikai-node04/400/300" width="400" height="300" loading="lazy" alt="旧照片翻看节点场景封面">
+                <span class="tag-type">情绪节点</span>
+              </div>
+              <div class="card-body">
+                <h4>旧照片：抽屉最底层那张</h4>
+                <p class="desc">翻看顺序影响回忆片段的排列。先看合照会提前暴露对方的隐瞒，先看单人照则延后到第 11 节。</p>
+                <div class="card-tags"><span class="tag">旧照片</span><span class="tag">回忆片段</span><span class="tag">隐瞒</span></div>
+                <div class="card-meta"><span class="hot">隐藏度高</span><span>第 9 节</span></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-cover">
+                <img src="https://picsum.photos/seed/meikai-node05/400/300" width="400" height="300" loading="lazy" alt="深夜电话节点场景封面">
+                <span class="tag-type">关键抉择</span>
+              </div>
+              <div class="card-body">
+                <h4>深夜电话：响到第七声</h4>
+                <p class="desc">接与不接分别通往两条线。接听会听到对方未说完的半句，不接则在次日收到一条解释短信。</p>
+                <div class="card-tags"><span class="tag">电话</span><span class="tag">半句台词</span><span class="tag">短信</span></div>
+                <div class="card-meta"><span class="hot">重玩必看</span><span>第 12 节</span></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-cover">
+                <img src="https://picsum.photos/seed/meikai-node06/400/300" width="400" height="300" loading="lazy" alt="旧友劝阻节点场景封面">
+                <span class="tag-type">支线人物</span>
+              </div>
+              <div class="card-body">
+                <h4>旧友劝阻：巷口的那句提醒</h4>
+                <p class="desc">旧友会说出对方当年的真实处境。听完与打断两种反应，决定后续是否出现「误会解除」节点。</p>
+                <div class="card-tags"><span class="tag">旧友</span><span class="tag">误会解除</span><span class="tag">支线</span></div>
+                <div class="card-meta"><span class="hot">信息量最大</span><span>第 13 节</span></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-cover">
+                <img src="https://picsum.photos/seed/meikai-node07/400/300" width="400" height="300" loading="lazy" alt="雨中对话节点场景封面">
+                <span class="tag-type">章末合流</span>
+              </div>
+              <div class="card-body">
+                <h4>雨中对话：说与不说的那句话</h4>
+                <p class="desc">全章核心节点。说出那句话进入和解线，咽回去则进入错过线，中途转身则直接跳到决裂线。</p>
+                <div class="card-tags"><span class="tag">雨中对话</span><span class="tag">和解线</span><span class="tag">错过线</span></div>
+                <div class="card-meta"><span class="hot">结局分水岭</span><span>第 15 节</span></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-cover">
+                <img src="https://picsum.photos/seed/meikai-node08/400/300" width="400" height="300" loading="lazy" alt="旧信重读节点场景封面">
+                <span class="tag-type">补充片段</span>
+              </div>
+              <div class="card-body">
+                <h4>旧信重读：未寄出的那封</h4>
+                <p class="desc">仅在保留铜扣且未归还时出现。信件内容会补全第 5 节争执的真实原因，是理解对方动机的关键。</p>
+                <div class="card-tags"><span class="tag">旧信</span><span class="tag">动机补全</span><span class="tag">隐藏片段</span></div>
+                <div class="card-meta"><span class="hot">稀有触发</span><span>第 16 节</span></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-cover">
+                <img src="https://picsum.photos/seed/meikai-node09/400/300" width="400" height="300" loading="lazy" alt="章末余韵节点场景封面">
+                <span class="tag-type">收束节点</span>
+              </div>
+              <div class="card-body">
+                <h4>章末余韵：灯灭之后</h4>
+                <p class="desc">根据前面三处抉择组合出四种收尾。最完整的版本会多出一段对方视角的独白，交代「欲断魂」的由来。</p>
+                <div class="card-tags"><span class="tag">章末</span><span class="tag">对方视角</span><span class="tag">独白</span></div>
+                <div class="card-meta"><span class="hot">四结局入口</span><span>第 17 节</span></div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- 更新动态 -->
+        <section class="block" id="updates">
+          <div class="block-head">
+            <h2>更新动态：本周新增与补全记录</h2>
+            <span class="sub">2026 年 11 月末 — 12 月初</span>
+          </div>
+          <ul class="update-list">
+            <li><span class="name">雨中对话节点</span><span class="brief">补全「中途转身」分支的第三段对白，决裂线不再突兀。</span><time>12-03</time></li>
+            <li><span class="name">旧信重读片段</span><span class="brief">新增信件全文，解释铜扣争执的真实原因。</span><time>12-02</time></li>
+            <li><span class="name">旧友劝阻节点</span><span class="brief">修正「打断」选项后误触误会解除的逻辑问题。</span><time>12-01</time></li>
+            <li><span class="name">深夜电话节点</span><span class="brief">接听后的半句台词增加字幕校对版本。</span><time>11-30</time></li>
+            <li><span class="name">站台重逢场景</span><span class="brief">补充丢弃车票时的擦肩镜头，与保留版本区分更明显。</span><time>11-29</time></li>
+            <li><span class="name">章末余韵独白</span><span class="brief">新增对方视角完整独白，约 240 字。</span><time>11-28</time></li>
+            <li><span class="name">铜扣归还分支</span><span class="brief">好感度数值微调，归还后由 +1 改为 +2。</span><time>11-27</time></li>
+            <li><span class="name">雨夜共伞节点</span><span class="brief">拒绝同行时增加一段独处描写，补齐情绪过渡。</span><time>11-26</time></li>
+            <li><span class="name">旧照片翻看</span><span class="brief">调整回忆片段排序，先看合照不再跳过第 11 节。</span><time>11-25</time></li>
+            <li><span class="name">和解结局门槛</span><span class="brief">明确三处抉择的组合条件，减少误判。</span><time>11-24</time></li>
+            <li><span class="name">错过结局尾声</span><span class="brief">增加一段站台空镜，与重逢场景形成对照。</span><time>11-23</time></li>
+            <li><span class="name">角色关系图</span><span class="brief">补入旧友与对方当年的交集说明。</span><time>11-22</time></li>
+          </ul>
+        </section>
+
+        <!-- 分类入口 -->
+        <section class="block" id="categories">
+          <div class="block-head">
+            <h2>分支分类：按内容方向查找节点</h2>
+            <span class="sub">8 个方向</span>
+          </div>
+          <div class="cat-grid">
+            <a class="cat-item" href="#featured"><b>重逢节点</b><small>站台、旧地、擦肩与对视</small></a>
+            <a class="cat-item" href="#featured"><b>信物分支</b><small>铜扣、旧车票、未寄出的信</small></a>
+            <a class="cat-item" href="#featured"><b>雨天场景</b><small>共伞、独行、章末雨中对话</small></a>
+            <a class="cat-item" href="#featured"><b>夜间对话</b><small>深夜电话、灯灭之后独白</small></a>
+            <a class="cat-item" href="#guide"><b>坦白时机</b><small>何时说出那句话代价最小</small></a>
+            <a class="cat-item" href="#ending"><b>结局门槛</b><small>和解、错过、决裂、留白</small></a>
+            <a class="cat-item" href="#deepdive"><b>角色动机</b><small>对方当年的真实处境</small></a>
+            <a class="cat-item" href="#comments"><b>玩家分歧</b><small>归还派与保留派的争论</small></a>
+          </div>
+        </section>
+
+        <!-- 深度解析 -->
+        <section class="block" id="deepdive">
+          <div class="block-head">
+            <h2>深度解析：三处抉择如何牵动全章</h2>
+            <span class="sub">约 480 字</span>
+          </div>
+          <div class="article-panel">
+            <h3>一、铜扣归还：看似加分，实则抬高后续门槛</h3>
+            <p>归还铜扣会立刻提升好感，但会把「旧信重读」片段锁死，因为信件本身与铜扣绑定。很多玩家第一次选择归还，结果在章末发现缺少解释对方动机的关键信息，导致雨中对话里那句台词显得突如其来。若目标是理解完整故事，保留铜扣更划算；若目标是快速进入和解线，归还可以省去一次坦白消耗。</p>
+
+            <h3>二、雨夜共伞：情绪收益与信息收益的取舍</h3>
+            <p>共伞是本章情绪浓度最高的段落，但它消耗一次坦白机会。坦白次数在章末雨中对话中决定你能说几句关键台词。选择共伞的玩家往往在章末只剩一次发言机会，容易被迫在「解释」和「道歉」之间二选一。</p>
+            <ul>
+              <li>偏情绪体验：共伞 + 保留铜扣，能拿到最完整的独白。</li>
+              <li>偏剧情理解：拒绝共伞 + 归还铜扣，信息密度最高。</li>
+              <li>偏结局收集：共伞 + 章末转身，最快进入决裂线。</li>
+            </ul>
+
+            <h3>三、雨中对话：一句话决定四种收尾</h3>
+            <p>章末雨中对话是全章唯一不可回退的节点。说出那句话进入和解线；咽回去进入错过线；中途转身进入决裂线；什么都不做则进入留白线。四条线里，留白线文本最短但留出的想象空间最大，也是玩家讨论最集中的方向。需要提醒的是，决裂线并非「坏结局」，它补全了「欲断魂」这个标题的另一层含义——断的不是关系，而是执念。</p>
+          </div>
+        </section>
+
+        <!-- 重玩路径 -->
+        <section class="block" id="guide">
+          <div class="block-head">
+            <h2>重玩路径：按目标倒推该从哪里回溯</h2>
+            <span class="sub">4 条路线</span>
+          </div>
+          <div class="steps">
+            <div class="step">
+              <b>补全和解线独白</b>
+              <p>从第 8 节回溯，选择共伞并保留铜扣，章末说出那句话，可解锁对方视角完整独白。</p>
+            </div>
+            <div class="step">
+              <b>理解对方动机</b>
+              <p>从第 5 节回溯，不归还铜扣，第 13 节听完旧友劝阻，第 16 节触发旧信重读。</p>
+            </div>
+            <div class="step">
+              <b>收集决裂线文本</b>
+              <p>从第 12 节回溯，不接深夜电话，第 15 节中途转身，可跳过两段对白直达收尾。</p>
+            </div>
+            <div class="step">
+              <b>体验留白线</b>
+              <p>三处抉择全部保持默认，章末不做任何操作，文本最短但余韵最长，适合二周目。</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="block" id="faq">
+          <div class="block-head">
+            <h2>常见问题：围绕本章的具体疑问</h2>
+            <span class="sub">6 问</span>
+          </div>
+          <div class="faq-panel">
+            <details>
+              <summary>第四章梅开二度欲断魂一共几个结局？</summary>
+              <div class="ans">四个：和解、错过、决裂、留白。区别主要来自章末雨中对话那一句话的处理方式，前面三处抉择影响的是结局里的对白内容与独白长度，而不是结局数量。</div>
+            </details>
+            <details>
+              <summary>铜扣到底该不该归还？</summary>
+              <div class="ans">看你想要什么。归还会提升好感、更快靠近和解线，但会锁死旧信重读片段；保留则能补全对方动机，代价是章末坦白次数更紧张。第一次玩建议保留，二周目再归还对比。</div>
+            </details>
+            <details>
+              <summary>雨夜共伞和章末坦白冲突吗？</summary>
+              <div class="ans">会冲突。共伞消耗一次坦白机会，章末雨中对话就只剩一次发言，容易被迫在解释与道歉之间二选一。想两全，需要在第 9 节翻看旧照片时选择单人照以延后信息暴露。</div>
+            </details>
+            <details>
+              <summary>第一次接触这一章，从哪个节点看起比较好？</summary>
+              <div class="ans">建议从第 3 节站台重逢看起，按顺序推进到第 15 节雨中对话。第 16 节旧信重读属于隐藏片段，首次阅读看不到很正常，不必刻意回溯。</div>
+            </details>
+            <details>
+              <summary>错过线和决裂线有什么区别？</summary>
+              <div class="ans">错过线是「没说出口」，关系仍在但停在原地；决裂线是「主动转身」，关系明确结束。前者尾声是站台空镜，后者尾声是灯灭后的独白，情绪落点完全不同。</div>
+            </details>
+            <details>
+              <summary>旧友劝阻那段能跳过吗？</summary>
+              <div class="ans">可以，但跳过会失去误会解除节点，章末雨中对话里对方的反应会显得缺乏铺垫。如果只想快速通关，跳过无妨；想理解全貌，建议听完。</div>
+            </details>
+          </div>
+        </section>
+
+        <!-- 评论 -->
+        <section class="block" id="comments">
+          <div class="block-head">
+            <h2>玩家评论：16 条真实讨论摘录</h2>
+            <span class="sub">含中性评价</span>
+          </div>
+          <div class="comment-grid">
+            <div class="comment"><div class="who"><span class="avatar">林</span><b>林间旧站台</b><time>12-03</time></div><p>雨中对话那段我反复看了三遍，说与不说差别太大了，第一次玩直接进了错过线。</p></div>
+            <div class="comment"><div class="who"><span class="avatar">铜</span><b>铜扣收藏者</b><time>12-03</time></div><p>坚持不归还铜扣，就为了看旧信重读，确实值，对方动机一下就通了。</p></div>
+            <div class="comment"><div class="who"><span class="avatar">雨</span><b>雨夜不带伞</b><time>12-02</time></div><p>共伞那段情绪很好，但章末只剩一次坦白，被迫放弃解释，有点憋。</p></div>
+            <div class="comment"><div class="who"><span class="avatar">阿</span><b>阿七不追更</b><time>12-02</time></div><p>决裂线其实不算坏结局，灯灭之后那段独白把标题解释清楚了。</p></div>
+            <div class="comment"><div class="who"><span class="avatar">站</span><b>站台第三根柱</b><time>12-01</time></div><p>旧车票我第一遍就丢了，擦肩而过那段比对视更难受。</p></div>
+            <div class="comment"><div class="who"><span class="avatar">深</span><b>深夜第七声</b><time>12-01</time></div><p>电话响到第七声才接，听到半句台词，第二天短信反而更扎心。</p></div>
+            <div class="comment"><div class="who"><span class="avatar">旧</span><b>旧友不打岔</b><time>11-30</time></div><p>巷口劝阻那段信息量最大，听完才知道当年不是单方面的问题。</p></div>
+            <div class="comment"><div class="who"><span class="avatar">留</span><b>留白爱好者</b><time>11-30</time></div><p>什么都不做的留白线文本最短，但我最喜欢，想象空间最大。</p></div>
+            <div class="comment"><div class="who"><span class="avatar">照</span><b>照片最底层</b><time>11-29</time></div><p>先看合照会提前暴露隐瞒，这点设计得挺细，第二遍才发现。</p></div>
+            <div class="comment"><div class="who"><span class="avatar">四</span><b>四结局收集控</b><time>11-29</time></div><p>四条线都走完了，和解线独白最长，决裂线最锋利，各有各的好。</p></div>
+            <div class="comment"><div class="who"><span class="avatar">坦</span><b>坦白次数焦虑</b><time>11-28</time></div><p>坦白次数这个设定有点折磨人，逼着你在情绪和信息之间选。</p></div>
+            <div class="comment"><div class="who"><span class="avatar">梅</span><b>梅开二度观察</b><time>11-28</time></div><p>标题里的梅开二度其实指的不是复合，而是同一种错误又犯了一次，看完旧信才明白。</p></div>
+            <div class="comment"><div class="who"><span class="avatar">空</span><b>空镜收集者</b><time>11-27</time></div><p>错过线的站台空镜和重逢场景对照着看，情绪落差很大。</p></div>
+            <div class="comment"><div class="who"><span class="avatar">打</span><b>打断派代表</b><time>11-27</time></div><p>我选了打断旧友，结果误会一直没解除，章末对方反应确实突兀，算是个教训。</p></div>
+            <div class="comment"><div class="who"><span class="avatar">二</span><b>二周目选手</b><time>11-26</time></div><p>二周目按路线图回溯，效率高很多，不用再到处试选项。</p></div>
+            <div class="comment"><div class="who"><span class="avatar">灯</span><b>灯灭之后</b><time>11-26</time></div><p>对方视角独白补得很到位，但要是能再多一点当年细节就更好了。</p></div>
+          </div>
+        </section>
+
+        <!-- 资讯 -->
+        <section class="block" id="news">
+          <div class="block-head">
+            <h2>相关资讯：本章近期动态</h2>
+            <span class="sub">6 条</span>
+          </div>
+          <div class="news-list">
+            <article class="news-item">
+              <img src="https://picsum.photos/seed/meikai-news01/600/400" width="600" height="400" loading="lazy" alt="雨中对话节点补全公告配图">
+              <div class="n-body">
+                <h4>雨中对话节点补全第三段对白</h4>
+                <p>决裂线新增中途转身后的过渡台词，衔接更自然。</p>
+                <time>2026-12-03</time>
+              </div>
+            </article>
+            <article class="news-item">
+              <img src="https://picsum.photos/seed/meikai-news02/600/400" width="600" height="400" loading="lazy" alt="旧信重读隐藏片段上线配图">
+              <div class="n-body">
+                <h4>旧信重读隐藏片段正式上线</h4>
+                <p>信件全文约 240 字，解释铜扣争执的真实原因。</p>
+                <time>2026-12-02</time>
+              </div>
+            </article>
+            <article class="news-item">
+              <img src="https://picsum.photos/seed/meikai-news03/600/400" width="600" height="400" loading="lazy" alt="铜扣归还好感度调整说明配图">
+              <div class="n-body">
+                <h4>铜扣归还好感度由 +1 调整为 +2</h4>
+                <p>官方称此举为降低首次进入和解线的难度。</p>
+                <time>2026-11-27</time>
+              </div>
+            </article>
+            <article class="news-item">
+              <img src="https://picsum.photos/seed/meikai-news04/600/400" width="600" height="400" loading="lazy" alt="玩家分歧统计发布配图">
+              <div class="n-body">
+                <h4>玩家分歧统计：归还派略高于保留派</h4>
+                <p>约 54% 玩家首次选择归还铜扣，保留派集中在二周目。</p>
+                <time>2026-11-25</time>
+              </div>
+            </article>
+            <article class="news-item">
+              <img src="https://picsum.photos/seed/meikai-news05/600/400" width="600" height="400" loading="lazy" alt="留白线讨论热度上升配图">
+              <div class="n-body">
+                <h4>留白线讨论热度持续上升</h4>
+                <p>社区关于「什么都不做」的解读帖一周内增加近三成。</p>
+                <time>2026-11-24</time>
+              </div>
+            </article>
+            <article class="news-item">
+              <img src="https://picsum.photos/seed/meikai-news06/600/400" width="600" height="400" loading="lazy" alt="角色关系图更新配图">
+              <div class="n-body">
+                <h4>角色关系图补入旧友与当年交集</h4>
+                <p>新增一条支线说明，解释旧友为何知晓内情。</p>
+                <time>2026-11-22</time>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- 相关推荐 -->
+        <section class="block" id="related">
+          <div class="block-head">
+            <h2>相关推荐：延伸方向与相邻章节</h2>
+            <span class="sub">8 个方向</span>
+          </div>
+          <div class="tag-index">
+            <a href="#deepdive">第三章伏笔回看</a>
+            <a href="#deepdive">第五章走向预判</a>
+            <a href="#featured">铜扣信物线整理</a>
+            <a href="#featured">站台重逢场景合集</a>
+            <a href="#guide">坦白次数分配策略</a>
+            <a href="#ending">四结局文本对比</a>
+            <a href="#comments">玩家分歧统计解读</a>
+            <a href="#news">旧友支线人物志</a>
+          </div>
+        </section>
+
+        <!-- 结局分层 + 时间线 -->
+        <section class="block" id="ending">
+          <div class="block-head">
+            <h2>结局分层与章内时间线</h2>
+            <span class="sub">4 种收尾 · 5 个时间点</span>
+          </div>
+          <div class="split-two">
+            <div class="layer-panel">
+              <div class="layer-row"><span class="layer-badge lv-a">S 级</span><span>和解线：说出那句话，独白最完整，信息最全。</span></div>
+              <div class="layer-row"><span class="layer-badge lv-a">A 级</span><span>留白线：不做操作，文本最短但余韵最长。</span></div>
+              <div class="layer-row"><span class="layer-badge lv-b">B 级</span><span>错过线：咽回去，关系停在原地，尾声为站台空镜。</span></div>
+              <div class="layer-row"><span class="layer-badge lv-c">C 级</span><span>决裂线：中途转身，关系明确结束，重情绪冲击。</span></div>
+            </div>
+            <ul class="timeline">
+              <li><b>第 3 节 · 站台重逢</b><small>旧车票是否保留决定相遇方式</small></li>
+              <li><b>第 5 节 · 铜扣归还</b><small>本章第一个硬分支</small></li>
+              <li><b>第 8 节 · 雨夜共伞</b><small>消耗一次坦白机会</small></li>
+              <li><b>第 15 节 · 雨中对话</b><small>全章唯一不可回退节点</small></li>
+              <li><b>第 17 节 · 章末余韵</b><small>四种收尾由前序抉择组合决定</small></li>
+            </ul>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- 右：辅助栏 -->
+      <aside class="aside-col" aria-label="辅助信息">
+        <div class="aside-card">
+          <h3>本章节点热度榜</h3>
+          <ol class="rank-list">
+            <li><span class="no">1</span><span class="t"><b>雨中对话</b><small>说与不说 · 结局分水岭</small></span></li>
+            <li><span class="no">2</span><span class="t"><b>铜扣归还</b><small>分歧最大 · 好感度 +2</small></span></li>
+            <li><span class="no">3</span><span class="t"><b>雨夜共伞</b><small>情绪浓度最高</small></span></li>
+            <li><span class="no">4</span><span class="t"><b>旧信重读</b><small>稀有隐藏片段</small></span></li>
+            <li><span class="no">5</span><span class="t"><b>深夜电话</b><small>响到第七声</small></span></li>
+            <li><span class="no">6</span><span class="t"><b>旧友劝阻</b><small>信息量最大</small></span></li>
+          </ol>
+        </div>
+        <div class="aside-card">
+          <h3>快速定位</h3>
+          <div class="tag-index" style="gap:7px">
+            <a href="#featured">重逢</a>
+            <a href="#featured">铜扣</a>
+            <a href="#featured">共伞</a>
+            <a href="#ending">和解线</a>
+            <a href="#ending">决裂线</a>
+            <a href="#guide">回溯点</a>
+            <a href="#faq">坦白次数</a>
+          </div>
+        </div>
+        <div class="aside-card">
+          <h3>阅读提示</h3>
+          <p style="font-size:12.5px;color:var(--text-2);margin:0;line-height:1.75">本章含剧透内容。未通关读者建议先看节点精选中的触发条件，再看深度解析中的动机部分。</p>
+        </div>
+      </aside>
+
+    </div>
+
+    <div class="no-result" id="noResult" role="status" aria-live="polite">没有找到匹配的节点或角色，换个关键词试试，例如「铜扣」「雨中」「旧友」。</div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#top">
+          <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+            <rect x="1.5" y="1.5" width="37" height="37" rx="10" stroke="#c9a15a" stroke-width="1.6"/>
+            <path d="M20 9c3.6 3.2 3.6 6.4 0 9.6-3.6-3.2-3.6-6.4 0-9.6Z" fill="#e6c07a"/>
+            <path d="M20 31c-3.6-3.2-3.6-6.4 0-9.6 3.6 3.2 3.6 6.4 0 9.6Z" fill="#8b6fd4"/>
+            <circle cx="20" cy="20" r="2.4" fill="#e8e4f2"/>
+          </svg>
+          <span class="brand-text">第四章<span>梅开二度欲断魂</span></span>
+        </a>
+        <p>围绕互动叙事第四章的分支节点、角色关系、结局门槛与重玩路线，做具体可查的整理与讨论汇总。</p>
+      </div>
+      <div class="footer-col">
+        <h4>章节内容</h4>
+        <ul>
+          <li><a href="#overview">章节概览</a></li>
+          <li><a href="#featured">节点精选</a></li>
+          <li><a href="#updates">更新动态</a></li>
+          <li><a href="#categories">分支分类</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>解析与路径</h4>
+        <ul>
+          <li><a href="#deepdive">深度解析</a></li>
+          <li><a href="#guide">重玩路径</a></li>
+          <li><a href="#ending">结局分层</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>社区与资讯</h4>
+        <ul>
+          <li><a href="#comments">玩家评论</a></li>
+          <li><a href="#news">相关资讯</a></li>
+          <li><a href="#related">延伸方向</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 第四章梅开二度欲断魂 内容整理站 · 剧情条目与讨论均为读者整理与示例条目。</span>
+      <span>本页为内容整理与讨论汇总，非官方发布渠道。</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var input = document.getElementById('siteSearch');
+  var noResult = document.getElementById('noResult');
+  var mainCol = document.querySelector('.main-col');
+  var sections = Array.prototype.slice.call(mainCol.querySelectorAll('section.block'));
+  var cards = Array.prototype.slice.call(mainCol.querySelectorAll('.card, .update-list li, .comment, .news-item, .cat-item, .step, details, .tag-index a'));
+
+  var originalText = new Map();
+  cards.forEach(function(el){
+    originalText.set(el, el.innerHTML);
+  });
+
+  function clearMarks(el){
+    if(originalText.has(el)){
+      el.innerHTML = originalText.get(el);
+    }
+  }
+
+  function escapeReg(s){
+    return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+  }
+
+  function highlight(el, q){
+    var html = originalText.get(el);
+    if(!html) return;
+    var reg = new RegExp('('+escapeReg(q)+')','gi');
+    // 仅在文本节点层面替换，避免破坏标签
+    var temp = document.createElement('div');
+    temp.innerHTML = html;
+    var walker = document.createTreeWalker(temp, NodeFilter.SHOW_TEXT, null);
+    var nodes = [];
+    while(walker.nextNode()){ nodes.push(walker.currentNode); }
+    nodes.forEach(function(n){
+      if(reg.test(n.nodeValue)){
+        var span = document.createElement('span');
+        span.innerHTML = n.nodeValue.replace(reg,'<mark>$1</mark>');
+        n.parentNode.replaceChild(span, n);
+      }
+    });
+    el.innerHTML = temp.innerHTML;
+  }
+
+  function run(){
+    var q = input.value.trim();
+    cards.forEach(clearMarks);
+    if(!q){
+      noResult.classList.remove('show');
+      sections.forEach(function(s){ s.classList.remove('hidden-by-search'); });
+      cards.forEach(function(el){ el.classList.remove('hidden-by-search'); });
+      return;
+    }
+    var matched = 0;
+    sections.forEach(function(sec){
+      var secCards = Array.prototype.slice.call(sec.querySelectorAll('.card, .update-list li, .comment, .news-item, .cat-item, .step, details, .tag-index a'));
+      var secHas = false;
+      if(secCards.length === 0){
+        var txt = sec.textContent.toLowerCase();
+        secHas = txt.indexOf(q.toLowerCase()) !== -1;
+        if(secHas) matched++;
+      } else {
+        secCards.forEach(function(el){
+          var txt = (originalText.get(el) || el.textContent).toLowerCase();
+          if(txt.indexOf(q.toLowerCase()) !== -1){
+            el.classList.remove('hidden-by-search');
+            highlight(el, q);
+            secHas = true;
+            matched++;
+          } else {
+            el.classList.add('hidden-by-search');
+          }
+        });
+      }
+      sec.classList.toggle('hidden-by-search', !secHas);
+    });
+    noResult.classList.toggle('show', matched === 0);
+  }
+
+  input.addEventListener('input', run);
+})();
+</script>
+
+</body>
+  </html>
